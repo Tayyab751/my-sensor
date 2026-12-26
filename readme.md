@@ -1,7 +1,7 @@
 # Task 1: Define Interfaces
 
 Tool: Python, VS Code.
-AI help: Claude.
+
 
 Run: python read.py
 
