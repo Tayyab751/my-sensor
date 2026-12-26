@@ -1,0 +1,25 @@
+sample_id,sensor,unit,result
+SAMPLE-0001,voltage,V,OK
+SAMPLE-0002,current,A,OK
+SAMPLE-0003,temperature,C,Too high
+SAMPLE-0004,voltage,V,Too high
+SAMPLE-0005,temperature,C,OK
+SAMPLE-0006,temperature,C,OK
+SAMPLE-0007,temperature,C,Too high
+SAMPLE-0008,current,A,Too high
+SAMPLE-0009,voltage,V,Too high
+SAMPLE-0010,current,A,OK
+SAMPLE-0011,voltage,V,OK
+SAMPLE-0012,voltage,V,Too high
+SAMPLE-0013,current,A,OK
+SAMPLE-0014,voltage,V,Too high
+SAMPLE-0015,temperature,C,Too high
+SAMPLE-0016,voltage,V,OK
+SAMPLE-0017,temperature,C,OK
+SAMPLE-0018,current,A,Too high
+SAMPLE-0019,temperature,C,Too high
+SAMPLE-0020,voltage,V,OK
+SAMPLE-0021,temperature,C,Too high
+SAMPLE-0022,current,A,OK
+SAMPLE-0023,current,A,Too high
+SAMPLE-0024,temperature,C,Too high
